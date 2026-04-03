@@ -1,0 +1,270 @@
+/**
+ * Demo Application Styles
+ */
+
+/* App layout */
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: inherit;
+}
+
+.app-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-subtitle {
+    color: #9ca3af;
+  }
+}
+
+/* Main content */
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Demo controls */
+.demo-controls {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .demo-controls {
+    background: #1f2937;
+    border-color: #374151;
+  }
+}
+
+.demo-controls__title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin: 0 0 12px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .demo-controls__title {
+    color: #9ca3af;
+  }
+}
+
+.demo-controls__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.demo-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: inherit;
+  color: #374151;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .demo-btn {
+    color: #f3f4f6;
+    background: #374151;
+    border-color: #4b5563;
+  }
+}
+
+.demo-btn:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.demo-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.demo-btn--active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+}
+
+.demo-btn--active:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
+
+/* Table section */
+.table-section {
+  width: 100%;
+}
+
+/* Features section */
+.features {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .features {
+    background: #1f2937;
+    border-color: #374151;
+  }
+}
+
+.features__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+.features__list {
+  margin: 0;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.features__list li {
+  line-height: 1.6;
+}
+
+.features__list strong {
+  color: #3b82f6;
+}
+
+/* Custom components used in table cells */
+.email-link {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  border-radius: 9999px;
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.status-badge--active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge--inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge--pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+@media (prefers-color-scheme: dark) {
+  .status-badge {
+    background: #374151;
+    color: #9ca3af;
+  }
+
+  .status-badge--active {
+    background: #14532d;
+    color: #86efac;
+  }
+
+  .status-badge--inactive {
+    background: #7f1d1d;
+    color: #fca5a5;
+  }
+
+  .status-badge--pending {
+    background: #78350f;
+    color: #fcd34d;
+  }
+}
+
+/* Custom empty state */
+.custom-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.custom-empty__icon {
+  font-size: 2.5rem;
+}
+
+.custom-empty__text {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.custom-empty__subtext {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+@media (prefers-color-scheme: dark) {
+  .custom-empty__subtext {
+    color: #9ca3af;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app {
+    padding: 16px;
+  }
+
+  .app-title {
+    font-size: 1.5rem;
+  }
+
+  .features {
+    padding: 16px;
+  }
+}
